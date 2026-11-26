@@ -1,0 +1,17 @@
+**[GoldLink Player Wiki](Home)**
+
+- [Progression and levels](Progression-and-Levels)
+- [Gym leaders and bosses](Gym-Leaders-and-Bosses)
+- [Wild Pokémon: New Bark Town to Azalea](Wild-Pokemon-New-Bark-Town-to-Azalea)
+- [Wild Pokémon: Goldenrod to Ecruteak](Wild-Pokemon-Goldenrod-to-Ecruteak)
+- [Wild Pokémon: Olivine, Cianwood and Mahogany](Wild-Pokemon-Olivine-Cianwood-and-Mahogany)
+- [Wild Pokémon: Mahogany to the Pokémon League](Wild-Pokemon-Mahogany-to-the-Pokemon-League)
+- [Wild Pokémon: Kanto](Wild-Pokemon-Kanto)
+- [Wild Pokémon: Post-game](Wild-Pokemon-the-Post-Game)
+- [Safari Zone](Safari-Zone)
+- [Gifts and special encounters](Gifts-and-Special-Encounters)
+- [Shops and items](Shops-and-Items)
+- [Evolution changes](Evolution-Changes)
+- [Mega Evolution](Mega-Evolution)
+- [Pokédex: where to find each Pokémon](Pokedex)
+- [Other changes and playing together](Other-Changes)
